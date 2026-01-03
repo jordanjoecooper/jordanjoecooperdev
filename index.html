@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JORDAN_JOE_COOPER.exe // SYSTEM_ONLINE</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Boot Screen -->
+    <div id="boot-screen" class="boot-screen">
+        <div class="boot-content">
+            <pre class="boot-terminal" id="boot-terminal">
+Award Modular BIOS v4.51PG, An Energy Star Ally
+Copyright (C) 1984-2026, Jordan Joe Cooper, Inc.
+
+
+JORDANJOECOOPER SYSTEM BIOS (C) 2026
+
+Detecting CPU: Intel 80486DX @ 66MHz ................ [OK]
+Memory Test: <span id="memory-count">0</span>K OK
+
+Award Plug and Play BIOS Extension v1.0A
+Initializing Plug and Play Cards...
+
+Detecting Primary Master  : QUANTUM_PROCESSOR_v2.0
+Detecting Primary Slave   : NEURAL_INTERFACE_ARRAY
+Detecting Secondary Master: AI_CORE_SYSTEM
+Detecting Secondary Slave : Not Detected
+
+Press DEL to enter SETUP, ESC to skip memory test
+
+Verifying DMI Pool Data.........
+
+<span id="boot-messages-term"></span>
+            </pre>
+        </div>
+    </div>
+
+    <div class="scanlines"></div>
+    <div class="crt-overlay"></div>
+
+    <div class="terminal-container" id="main-content">
+        <header class="terminal-header">
+            <div class="terminal-title">
+                <span class="glitch" data-text="root@jjcooper:~$">root@jjcooper:~$</span>
+            </div>
+            <div class="terminal-controls">
+                <span class="control-btn close"></span>
+                <span class="control-btn minimize"></span>
+                <span class="control-btn maximize"></span>
+            </div>
+        </header>
+
+        <main class="terminal-content">
+            <!-- CLI Session Start -->
+            <div class="cli-line">
+                <span class="cli-prompt">root@jjcooper:~$</span> <span class="cli-command">cat /etc/motd</span>
+            </div>
+            <div class="cli-output">
+                <pre class="ascii-art">
+     ██╗ ██████╗ ██████╗ ██████╗  █████╗ ███╗   ██╗
+     ██║██╔═══██╗██╔══██╗██╔══██╗██╔══██╗████╗  ██║
+     ██║██║   ██║██████╔╝██║  ██║███████║██╔██╗ ██║
+██   ██║██║   ██║██╔══██╗██║  ██║██╔══██║██║╚██╗██║
+╚█████╔╝╚██████╔╝██║  ██║██████╔╝██║  ██║██║ ╚████║
+ ╚════╝  ╚═════╝ ╚═╝  ╚═╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝
+
+     ██╗ ██████╗ ███████╗ ██████╗ ██████╗  ██████╗ ██████╗ ███████╗██████╗
+     ██║██╔═══██╗██╔════╝██╔════╝██╔═══██╗██╔═══██╗██╔══██╗██╔════╝██╔══██╗
+     ██║██║   ██║█████╗  ██║     ██║   ██║██║   ██║██████╔╝█████╗  ██████╔╝
+██   ██║██║   ██║██╔══╝  ██║     ██║   ██║██║   ██║██╔═══╝ ██╔══╝  ██╔══██╗
+╚█████╔╝╚██████╔╝███████╗╚██████╗╚██████╔╝╚██████╔╝██║     ███████╗██║  ██║
+ ╚════╝  ╚═════╝ ╚══════╝ ╚═════╝ ╚═════╝  ╚═════╝ ╚═╝     ╚══════╝╚═╝  ╚═╝
+                </pre>
+            </div>
+
+            <div class="cli-line">
+                <span class="cli-prompt">root@jjcooper:~$</span> <span class="cli-command">whoami</span>
+            </div>
+            <div class="cli-output">
+                <div class="cli-info">NAME: J O R D A N&nbsp;&nbsp;J O E&nbsp;&nbsp;C O O P E R</div>
+                <div class="cli-info">ROLE: <a href="https://jordanjoecooper.com/experience.html" target="_blank" class="cli-link">HEAD_OF_ENGINEERING // CTO</a></div>
+                <div class="cli-info">STATUS: <span class="status-online">ONLINE ●</span></div>
+                <div class="cli-info">UPTIME: <span id="uptime">CALCULATING...</span></div>
+            </div>
+
+            <div class="cli-line">
+                <span class="cli-prompt">root@jjcooper:~$</span> <span class="cli-command">./matrix_rain &</span>
+            </div>
+            <div class="cli-output">
+                <div class="cli-info">[1] 2048</div>
+                <div class="cli-info">Process started in background...</div>
+                <div class="matrix-wrapper">
+                    <canvas id="matrix-canvas"></canvas>
+                </div>
+            </div>
+
+            <div class="cli-line">
+                <span class="cli-prompt">root@jjcooper:~$</span> <span class="cli-command">./cybersnake</span>
+            </div>
+            <div class="cli-output">
+                <div class="game-container-cli">
+                    <div class="game-header-cli">
+                        <div class="game-title-cli">CYBER_SNAKE_v1.0</div>
+                        <div class="game-stats">
+                            <span class="game-stat">SCORE: <span id="score">0</span></span>
+                            <span class="game-stat">HIGH: <span id="high-score">0</span></span>
+                        </div>
+                    </div>
+
+                    <div class="game-area">
+                        <canvas id="snake-canvas" width="400" height="400"></canvas>
+                        <div id="game-over" class="game-over hidden">
+                            <div class="game-over-text">GAME_OVER</div>
+                            <div class="game-over-score">FINAL_SCORE: <span id="final-score">0</span></div>
+                            <button id="restart-game-btn" class="cli-button">RESTART</button>
+                        </div>
+                    </div>
+
+                    <div class="game-controls-section">
+                        <button id="start-game-btn" class="game-btn-primary">START GAME</button>
+                        <div class="controls-info">
+                            <div class="control-hint">Keyboard: Arrow keys or WASD</div>
+                            <div class="control-hint mobile-only">Touch: Use buttons below</div>
+                        </div>
+                    </div>
+
+                    <div class="mobile-controls" id="mobile-controls">
+                        <div class="dpad">
+                            <button class="dpad-btn dpad-up" data-direction="up">▲</button>
+                            <div class="dpad-middle">
+                                <button class="dpad-btn dpad-left" data-direction="left">◀</button>
+                                <button class="dpad-btn dpad-right" data-direction="right">▶</button>
+                            </div>
+                            <button class="dpad-btn dpad-down" data-direction="down">▼</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cli-line">
+                <span class="cli-prompt">root@jjcooper:~$</span> <span class="cli-command">cat ~/.links</span>
+            </div>
+            <div class="cli-output">
+                <div class="cli-links">
+                    <a href="https://github.com/jordanjoecooper" target="_blank" class="cli-link-item">
+                        <span class="cli-link-label">[GITHUB]</span>
+                        <span class="cli-link-url">https://github.com/jordanjoecooper</span>
+                    </a>
+                    <a href="https://linkedin.com/in/jordanjoecooper" target="_blank" class="cli-link-item">
+                        <span class="cli-link-label">[LINKEDIN]</span>
+                        <span class="cli-link-url">https://linkedin.com/in/jordanjoecooper</span>
+                    </a>
+                    <a href="https://x.com/jordanjoecooper" target="_blank" class="cli-link-item">
+                        <span class="cli-link-label">[X]</span>
+                        <span class="cli-link-url">https://x.com/jordanjoecooper</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="cli-line">
+                <span class="cli-prompt">root@jjcooper:~$</span> <span class="cli-cursor">█</span>
+            </div>
+        </main>
+
+        <footer class="terminal-footer">
+            <span class="footer-text">© 2026 jordanjoecooper // ALL_RIGHTS_RESERVED</span>
+            <span class="footer-status">
+                <span class="status-indicator"></span>
+                SYSTEM_STATUS: <span class="glitch-sm" data-text="OPERATIONAL">OPERATIONAL</span>
+            </span>
+        </footer>
+    </div>
+
+    <!-- Alan Turing Easter Egg -->
+    <div id="turing-modal" class="turing-modal hidden">
+        <div class="turing-content">
+            <button class="turing-close" id="turing-close">×</button>
+            <div class="turing-header">
+                <div class="turing-portrait">
+                    <pre class="turing-ascii">
+    ████████████████
+   ██            ██
+  ██   ██    ██   ██
+  ██   ██    ██   ██
+  ██              ██
+   ██            ██
+    ██          ██
+     ██  ████  ██
+      ██      ██
+       ████████
+                    </pre>
+                </div>
+                <h2 class="turing-title">ALAN TURING</h2>
+                <div class="turing-subtitle">1912 - 1954</div>
+            </div>
+            <div class="turing-quote">
+                <p>"We can only see a short distance ahead, but we can see plenty there that needs to be done."</p>
+                <div class="quote-attribution">— Alan Turing, Computing Machinery and Intelligence (1950)</div>
+            </div>
+            <div class="turing-tribute">
+                <p>Father of Computer Science and Artificial Intelligence</p>
+                <p>Codebreaker • Mathematician • Visionary</p>
+                <p class="turing-final">In memory of those who compute the impossible.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
